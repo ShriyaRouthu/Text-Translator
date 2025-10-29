@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Clean centered layout with no gradient */
+body {
+  @apply bg-white min-h-screen flex items-center justify-center;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Optional: Add a soft border and shadow to input boxes globally */
+textarea,
+select,
+input {
+  @apply border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:ring-2 focus:ring-blue-300 outline-none transition;
+}
